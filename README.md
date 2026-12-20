@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi there, I'm Abdulrahman Al-Sawadi 👋
+📱 Mobile App Development Engineer | Flutter Developer
+I'm passionate about developing modern, scalable, and user-friendly mobile applications using Flutter and Dart.
 
-<!--
-**aboudwork7/aboudwork7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy transforming creative ideas into digital experiences and continuously improving my technical skills.
+👨‍💻 About Me
+- 📱 Mobile App Development Engineer.
+- 💙 Passionate about Flutter & Dart.
+- 🚀 Focused on cross-platform mobile applications.
+- 🌱 Always learning new technologies.
+- 📍 Yemen 🇾🇪
+🛠️ Languages & Tools
+## 🛠️ Languages & Tools
 
-Here are some ideas to get you started:
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,git,github)](https://skillicons.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+🎯 My Goals
+- Develop high-quality mobile applications.
+- Write clean and maintainable code.
+- Contribute to open-source projects.
+- Continuously grow as a software engineer.
+💡 Turning ideas into innovative mobile experiences.
+⭐ Thanks for visiting my profile!
